@@ -117,5 +117,5 @@ public class DialogueLines : MonoBehaviour
         // Hide the dialogue and quiz choice buttons
         HideDialogue();
         quizChoiceButtons.SetActive(false);
-    }
+    }//May add a backwards button for users to backread
 }
